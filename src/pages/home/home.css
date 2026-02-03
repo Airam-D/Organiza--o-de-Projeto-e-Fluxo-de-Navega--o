@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-image: url("/src/assets/images/img-fundo.png");
+    background-size: cover;
+    background-position: center;
+}
+
+
+.container {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 300px;
+    text-align: center;
+
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+}
